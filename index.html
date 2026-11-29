@@ -226,9 +226,73 @@ nav .buy{border-color:#2b4570;box-shadow:0 0 14px #3d7ed622 inset}
 @media(max-width:900px){.packg{grid-template-columns:1fr 1fr;grid-template-areas:"w w" "t th" "t tx"}}
 @media(max-width:560px){.packg{grid-template-columns:1fr;grid-template-areas:"w" "t" "th" "tx"}.pk.tall video{max-height:70vh}}
 </style>
+
+<style id="ms-hero">
+/* v556: hero etter MotionSites-reglene – én idé, mediet bærer designet, teksten og logoen kolliderer ikke, pill-knapper, korn, koreografert inngang */
+.grain{position:fixed;inset:0;z-index:100;pointer-events:none;opacity:.07;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+::selection{background:#ff3b4a;color:#fff}
+.hero{min-height:min(760px,calc(100dvh - 120px))!important;border-radius:28px!important;align-items:center!important;background:#000!important;box-shadow:0 30px 80px #000a!important;border-color:#ffffff14!important}
+.hero video,.hero img.poster{width:80%!important;left:auto!important;right:-17%!important;object-position:50% 50%!important}
+.hero .shade{background:linear-gradient(90deg,#000 0%,#000e 26%,#0009 46%,#0000 66%),linear-gradient(180deg,#0000 70%,#000c 100%)!important}
+.hero .in{max-width:600px!important;padding:clamp(28px,5.5vw,72px)!important}
+.hero h1{font-size:clamp(28px,3.3vw,48px)!important;line-height:1.02!important;}.hero h1 .l{display:block;white-space:nowrap}.hero h1{letter-spacing:-.02em!important;margin-bottom:22px!important}
+.hero h1 em,.hero h1 em *{font-style:normal;color:#ffffff9c!important;text-shadow:none!important;filter:none!important;background:none!important;-webkit-text-fill-color:currentColor!important}
+.hero .lead{font-size:17px!important;line-height:1.55!important;color:#ffffffb0!important;max-width:30rem!important;margin-bottom:30px!important}
+.hero .eyebrow{display:inline-flex!important;align-items:center;gap:10px;padding:5px 14px 5px 5px!important;font:500 12px/1 var(--body,inherit)!important;letter-spacing:.02em!important;text-transform:none!important;color:#ffffffcc!important;background:#ffffff0d!important;border:1px solid #ffffff1f!important;box-shadow:none!important;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.hero .eyebrow b{background:#ff3b4a;color:#fff;border-radius:999px;padding:5px 9px;font-size:11px;font-weight:600}
+.hero .eyebrow::before{display:none!important}
+.hero .btn{border-radius:999px!important;padding:12px 22px!important;font-size:14.5px!important;font-weight:600!important}
+.hero .btn.p{background:#fff!important;color:#000!important;padding-right:8px!important;gap:12px!important;box-shadow:none!important}
+.hero .btn.p .ar{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:#000;color:#fff;transition:transform .25s cubic-bezier(.22,1,.36,1)}
+.hero .btn.p:hover .ar{transform:rotate(45deg)}
+.hero .btn.s{background:#ffffff0f!important;border:1px solid #ffffff26!important;color:#fff!important;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.hero .btn:active{transform:scale(.97)}
+.hstats{display:flex;gap:clamp(18px,3vw,40px);list-style:none;padding:0;margin:36px 0 0;border-top:1px solid #ffffff1a;padding-top:20px}
+.hstats li{display:flex;flex-direction:column;gap:4px}.hstats b{white-space:nowrap;font:600 18px/1 var(--display,inherit);color:#fff;letter-spacing:-.01em}.hstats span{font-size:12px;color:#ffffff73}
+@keyframes msIn{from{opacity:0;transform:translateY(24px);filter:blur(8px)}to{opacity:1;transform:none;filter:none}}
+@keyframes msMedia{from{opacity:0;transform:scale(1.06)}to{opacity:1;transform:none}}
+.hero video,.hero img.poster{animation:msMedia 1.8s cubic-bezier(.16,1,.3,1) both}
+.hero .in>*{animation:msIn .9s cubic-bezier(.22,1,.36,1) both}
+.hero .in>:nth-child(1){animation-delay:.15s}.hero .in>:nth-child(2){animation-delay:.3s}.hero .in>:nth-child(3){animation-delay:.45s}.hero .in>:nth-child(4){animation-delay:.6s}.hero .in>:nth-child(5){animation-delay:.75s}
+header.top{animation:msIn .8s cubic-bezier(.22,1,.36,1) both}
+@media (max-width:760px){
+ .hero{min-height:0!important;flex-direction:column!important;align-items:stretch!important;justify-content:flex-end!important;padding-top:58vw}
+ .hero video,.hero img.poster{width:100%!important;right:0!important;height:72vw!important;bottom:auto!important;object-position:50% 40%!important}
+ .hero .shade{background:linear-gradient(180deg,#0000 0,#0000 30vw,#000 70vw)!important}
+ .hero .in{padding:0 22px 28px!important}
+ .hero h1{font-size:clamp(26px,8.4vw,38px)!important}.hero h1 .l{white-space:normal}
+ .hero .cta{flex-direction:column;align-items:stretch}.hero .btn{justify-content:center}
+ .hstats{gap:16px;justify-content:space-between}.hstats b{font-size:13px}.hstats span{font-size:11px}
+}
+@media (prefers-reduced-motion:reduce){.hero .in>*,.hero video,.hero img.poster,header.top{animation:none!important}}
+</style>
+
+<style id="ms-page">
+/* v557: hele siden i samme enkle stil som heroen */
+section{padding-block:120px 0!important}
+.kick{font:500 13px/1 var(--body,inherit)!important;letter-spacing:0!important;text-transform:none!important;color:#ffffff73!important;text-shadow:none!important;margin-bottom:16px!important}
+.kick::before{content:none!important}
+h2{font-size:clamp(28px,3.4vw,46px)!important;line-height:1.05!important;letter-spacing:-.015em!important;margin-bottom:16px!important;max-width:22ch}
+.sub{color:#ffffffa0!important;font-size:17px!important;max-width:36rem!important;margin-bottom:44px!important}
+.step,.f,.pk,.look,.faq details,.price{border:1px solid #ffffff14!important;border-radius:24px!important;background:#ffffff05!important;box-shadow:none!important}
+.step b{background:#fff!important;color:#000!important;border-radius:999px!important}
+.f .t{font:500 12px/1 var(--body,inherit)!important;letter-spacing:0!important;text-transform:none!important;color:#ff3b4a!important}
+.btn{border-radius:999px!important}
+.btn.p{background:#fff!important;color:#000!important;box-shadow:none!important}
+.btn.s{background:#ffffff0f!important;border:1px solid #ffffff26!important;color:#fff!important}
+header.top nav a.buy{border-radius:999px!important;background:#fff!important;color:#000!important;border:0!important}
+.price .amt{font-size:clamp(40px,5vw,64px)!important;letter-spacing:-.03em}
+.warn{border-radius:16px!important}
+.faq{max-width:760px}
+.faq details summary{padding:20px 0!important;font-size:16px}
+@media(min-width:861px){.feat{grid-template-columns:repeat(3,1fr)!important}.feat .f{grid-column:auto!important}}
+#try iframe{border-radius:24px!important;border:1px solid #ffffff14!important}
+footer{margin-top:120px!important}
+</style>
 </head>
 <body>
 <div class="wrap">
+<div class="grain" aria-hidden="true"></div>
 <header class="top">
   <a class="brand" href="#"><img src="logo-mark.png" alt="" width="38" height="38"><span>Afterhours <i>VFX</i></span></a>
   <nav aria-label="Main"><a href="#how">How it works</a><a href="#pack">Beat Pack</a><a href="#looks">Looks</a><a href="#features">Features</a><a href="#faq">FAQ</a><a class="buy" href="#get" data-buy>Get it</a></nav>
@@ -238,16 +302,16 @@ nav .buy{border-color:#2b4570;box-shadow:0 0 14px #3d7ed622 inset}
   <img class="poster" src="shots/hero-bp.jpg" alt="" aria-hidden="true" style="object-position:72% 50%">
   <video id="herov" autoplay muted loop playsinline preload="auto" aria-hidden="true" poster="shots/hero-bp.jpg" style="object-position:72% 50%"><source src="clips/hero-bp.mp4" type="video/mp4"></video>
   <div class="shade"></div>
-  <div class="hud" aria-hidden="true"><i></i><i></i><i></i><i></i><b>AH-01 · Visual unit · 4K60</b></div>
+  
   <div class="in">
-    <span class="eyebrow">Beat Pack · for producers &amp; type beat channels</span>
-    <h1>One beat in. <em>Ready to post</em> out.</h1>
-    <p class="lead">Drop your beat, pick a look, click Beat Pack. You get the YouTube video, Shorts cut from the drops, a thumbnail and upload text with title, description and tags – in minutes, not an evening in an editor. The visuals move with every kick, snare and drop.</p>
+    <span class="eyebrow"><b>New</b>Beat Pack for producers</span>
+    <h1><span class="l">One beat in.</span> <span class="l"><em>Ready to post.</em></span></h1>
+    <p class="lead">Drop a beat, pick a look, click once. You get the YouTube video, Shorts from the drops, a thumbnail and the upload text – in minutes, not an evening.</p>
     <div class="cta">
-      <a class="btn p" href="#try">Try it free – no sign-up</a>
+      <a class="btn p" href="#try">Try it free <span class="ar" aria-hidden="true"><svg viewBox="0 0 16 16" width="12" height="12"><path d="M4 12L12 4M6 4h6v6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
       <a class="btn s" href="#get" data-buy>Get the desktop app</a>
     </div>
-    <p class="fine">Free in your browser · Windows app $19.99 once, no subscription · your music never leaves your computer</p>
+    <ul class="hstats" aria-label="At a glance"><li><b>16:9 · 9:16</b><span>video and Shorts</span></li><li><b>1 click</b><span>from beat to upload</span></li><li><b>$19.99</b><span>once, no subscription</span></li></ul>
   </div>
 </div>
 
@@ -269,9 +333,9 @@ nav .buy{border-color:#2b4570;box-shadow:0 0 14px #3d7ed622 inset}
   <div class="packg">
     <figure class="pk wide"><img src="shots/bp-youtube.jpg" alt="The YouTube video: a Halo visualizer with logo, smoke background and the beat title" loading="lazy"><figcaption><h3>YouTube video · 16:9</h3><p>The whole beat, with visuals that hit on every kick and drop. Up to 4K in the desktop app.</p></figcaption></figure>
     <figure class="pk tall"><video autoplay muted loop playsinline preload="none" poster="shots/bp-short.jpg"><source src="clips/bp-short.mp4" type="video/mp4"></video><figcaption><h3>Shorts · 9:16</h3><p>1–3 Shorts of 15, 30 or 60 seconds, cut from the drops. Optional “Full beat on my channel” at the bottom.</p></figcaption></figure>
-    <figure class="pk"><img src="shots/bp-thumb.jpg" alt="Thumbnail made by Beat Pack: logo and visuals from the drop" loading="lazy"><figcaption><h3>Thumbnail</h3><p>1920×1080, under 2 MB. Just your logo and the visuals – or a big bold title, or black &amp; white.</p></figcaption></figure>
+    <figure class="pk"><img src="shots/bp-thumb.jpg" alt="Thumbnail made by Beat Pack: logo and visuals from the drop" loading="lazy"><figcaption><h3>Thumbnail</h3><p>1920×1080, under 2 MB. A clean frame from the video – just your logo and the visuals.</p></figcaption></figure>
     <figure class="pk txt"><pre id="bptxt">YOUTUBE TITLE
-Trap Type Beat 2026 - "TUFF TRAP" (140 BPM)
+Trap Type Beat 2026 - "NIGHT DRIVE" (140 BPM)
 
 💰 Buy / lease: your-beat-store.com
 📩 Contact: you@email.com
@@ -281,83 +345,39 @@ trap type beat, trap beat, trap instrumental,
 type beat 2026, instrumental, beats …
 
 SHORTS CAPTION
-"TUFF TRAP" – trap type beat 🔥 #shorts</pre><figcaption><h3>Upload text</h3><p>Title, description with your links, tags and a Shorts caption – ready to paste. Add the artist people search for, and [FREE] if you want.</p></figcaption></figure>
+"NIGHT DRIVE" – trap type beat 🔥 #shorts</pre><figcaption><h3>Upload text</h3><p>Title, description with your links, tags and a Shorts caption – ready to paste. Edit the title and style any way you like.</p></figcaption></figure>
   </div>
-  <ul class="tools">
-    <li><b>BPM</b> found from the audio</li>
-    <li><b>Your links</b> filled in every time</li>
-    <li><b>4 looks</b> – Trap, Drill, Lo-fi, EDM</li>
-    <li><b>8 animated backgrounds</b>, no license needed</li>
-    <li><b>Projects</b> – save each beat with its own logo and title</li>
-    <li><b>Simple view</b> for the essentials, Pro for everything</li>
-  </ul>
 </section>
 
-<section id="new">
-  <p class="kick">Just added</p>
-  <h2>New and upgraded</h2>
-  <p class="sub">Fresh looks from the latest updates – rendered straight from the app in 9:16, the way they land on TikTok and Reels.</p>
-  <div class="newg">
-    <figure class="nw"><video autoplay muted loop playsinline preload="none" poster="shots/new-y97.jpg"><source src="clips/new-y97.mp4" type="video/mp4"></video><span class="tag">New scene</span><figcaption><h3>'97</h3><p>An analog video synth that looks like a tape from 1997 – flowing, grainy and warm. Loops seamlessly for Spotify Canvas.</p></figcaption></figure>
-    <figure class="nw"><video autoplay muted loop playsinline preload="none" poster="shots/new-fbk.jpg"><source src="clips/new-fbk.mp4" type="video/mp4"></video><span class="tag">Upgraded</span><figcaption><h3>Feedback</h3><p>A video-feedback tunnel that keeps folding into itself, with spinning shapes and color fringing.</p></figcaption></figure>
-    <figure class="nw"><video autoplay muted loop playsinline preload="none" poster="shots/new-skull.jpg"><source src="clips/new-skull.mp4" type="video/mp4"></video><span class="tag">Upgraded</span><figcaption><h3>Swarm · Skull</h3><p>Turn up Density for a solid skull of sparks, with motion blur when you spin it fast.</p></figcaption></figure>
-    <figure class="nw"><video autoplay muted loop playsinline preload="none" poster="shots/new-rain.jpg"><source src="clips/new-rain.mp4" type="video/mp4"></video><span class="tag">Upgraded</span><figcaption><h3>Rain Window</h3><p>Slim drops running down the glass in front of any scene.</p></figcaption></figure>
-    <figure class="nw"><video autoplay muted loop playsinline preload="none" poster="shots/new-soap.jpg"><source src="clips/new-soap.mp4" type="video/mp4"></video><span class="tag">Upgraded</span><figcaption><h3>Soap Bubble</h3><p>A shimmering oil-slick film across the whole picture.</p></figcaption></figure>
-    <figure class="nw"><video autoplay muted loop playsinline preload="none" poster="shots/new-xerox.jpg"><source src="clips/new-xerox.mp4" type="video/mp4"></video><span class="tag pro">Pro filter</span><figcaption><h3>Xerox</h3><p>Hard black-and-white photocopy grain that turns any scene into a flyer.</p></figcaption></figure>
-    <figure class="nw"><video autoplay muted loop playsinline preload="none" poster="shots/new-melt.jpg"><source src="clips/new-melt.mp4" type="video/mp4"></video><span class="tag pro">Pro filter</span><figcaption><h3>Melt</h3><p>The picture drips and smears on the beat.</p></figcaption></figure>
-    <figure class="nw"><video autoplay muted loop playsinline preload="none" poster="shots/new-demo.jpg"><source src="clips/new-demo.mp4" type="video/mp4"></video><span class="tag">Upgraded</span><figcaption><h3>Demo</h3><p>A retro checkerboard floor with glowing copper bars.</p></figcaption></figure>
-  </div>
-  <ul class="tools">
-    <li><b>Beat mix</b> – cut between your videos on the beat</li>
-    <li><b>16:9 + 9:16</b> in one export</li>
-    <li><b>Seamless loops</b> for Spotify Canvas</li>
-    <li><b>Style packs</b> – one click, whole look</li>
-    <li><b>Auto scenes</b> on every drop</li>
-    <li><b>Camera moves</b> on the timeline</li>
-  </ul>
-</section>
 
 <section id="looks">
   <p class="kick">Looks</p>
-  <h2>One beat, fourteen worlds</h2>
-  <p class="sub">Straight from the app – no mockups. Fourteen scenes, each moving to your music in its own way, and 35 filters to push any of them further.</p>
+  <h2>One beat, many worlds.</h2>
+  <p class="sub">Fourteen scenes and 35 filters, all straight from the app.</p>
   <div class="looks">
     <figure class="look big"><img src="shots/fractal.jpg" alt="Fractal scene: an endless dive into a glowing fractal" loading="lazy"><figcaption><h3>Fractal</h3><p>An endless dive that accelerates with your track. Pick the pattern – seahorse, starfish, lightning and more.</p></figcaption></figure>
     <figure class="look"><video autoplay muted loop playsinline preload="none" poster="shots/tunnel.jpg"><source src="clips/tunnel.mp4" type="video/mp4"><source src="clips/tunnel.webm" type="video/webm"></video><figcaption><h3>Tunnel</h3><p>Neon rings you fly through, reshaping as the song builds.</p></figcaption></figure>
-    <figure class="look"><img src="shots/swarm.jpg" alt="Swarm scene: a tight cloud of particles forming shapes" loading="lazy"><figcaption><h3>Swarm</h3><p>Thousands of sparks that lock into shapes on every kick.</p></figcaption></figure>
     <figure class="look"><video autoplay muted loop playsinline preload="none"><source src="clips/orbits.mp4" type="video/mp4"><source src="clips/orbits.webm" type="video/webm"></video><figcaption><h3>Orbits</h3><p>Layers of sacred geometry, spinning to the groove.</p></figcaption></figure>
-    <figure class="look"><img src="shots/topo.jpg" alt="Topo scene: glowing contour lines" loading="lazy"><figcaption><h3>Topo</h3><p>Contour lines that rise and roll with the bass.</p></figcaption></figure>
     <figure class="look"><video autoplay muted loop playsinline preload="none"><source src="clips/hyper.mp4" type="video/mp4"><source src="clips/hyper.webm" type="video/webm"></video><figcaption><h3>Hyperspace</h3><p>From still stars to lightspeed – with your lyrics riding on top.</p></figcaption></figure>
-    <figure class="look"><img src="shots/spectra.jpg" alt="Spectra scene: a 3D spectrum landscape" loading="lazy"><figcaption><h3>Spectra</h3><p>Your mixdown as a living 3D landscape.</p></figcaption></figure>
     <figure class="look"><video autoplay muted loop playsinline preload="none"><source src="clips/void.mp4" type="video/mp4"><source src="clips/void.webm" type="video/webm"></video><figcaption><h3>Void</h3><p>Hard-cut title cards and an eclipse, slammed on every kick and snare.</p></figcaption></figure>
-    <figure class="look"><video autoplay muted loop playsinline preload="none"><source src="clips/organic.mp4" type="video/mp4"><source src="clips/organic.webm" type="video/webm"></video><figcaption><h3>Organic</h3><p>A breathing atom of light that follows the melody.</p></figcaption></figure>
-    <figure class="look big"><img src="shots/frame.jpg" alt="Frame scene: three 9:16 videos with a glowing frame and the song title" loading="lazy"><figcaption><h3>Frame · made for 9:16</h3><p>A glowing frame built for TikTok, Reels and Shorts. Another scene plays inside, the look flips on every drop, and your song title sits underneath.</p></figcaption></figure>
-    <figure class="look"><img src="shots/ocean.jpg" alt="Spectra Ocean view: a night sea with a city skyline and moon" loading="lazy"><figcaption><h3>Spectra · Ocean</h3><p>A night sea that swells with the bass and shimmers on every hit.</p></figcaption></figure>
-    <figure class="look"><img src="shots/halo.jpg" alt="Halo scene: a circular spectrum around a logo" loading="lazy"><figcaption><h3>Halo</h3><p>A circular spectrum wrapped around your logo or cover art. Six shapes.</p></figcaption></figure>
-    <figure class="look"><img src="shots/terrain.jpg" alt="Swarm Terrain view: a glowing wireframe landscape" loading="lazy"><figcaption><h3>Swarm · Terrain</h3><p>A waveform landscape to fly over and dive into.</p></figcaption></figure>
-    <figure class="look"><img src="shots/atom.jpg" alt="Organic Atom mode: a glowing atom with radiation sparks" loading="lazy"><figcaption><h3>Organic · Atom</h3><p>A living atom that flares on the kick and throws radiation sparks.</p></figcaption></figure>
   </div>
 </section>
 
 <section id="features">
   <p class="kick">Made for music</p>
-  <h2>Built for release day</h2>
-  <p class="sub">Everything you need to finish the video – and nothing that gets in the way.</p>
+  <h2>Built for release day.</h2>
+  
   <div class="feat">
-    <div class="f" style="grid-column:1/-1"><div class="t">Halo</div><h3>The music-channel look, made yours</h3><p>A spectrum ring around your logo or cover, your own background picture or video loop – or one of 8 animated Pro looks – and your title underneath. Drag the logo and background into place. The classic still-picture type beat video is one click too, with the ◆ Type beat style pack.</p></div>
     <div class="f"><div class="t">Sync</div><h3>It moves like your track, not like a metronome</h3><p>Kick, snare, claps and melody each drive their own movement. It feels the build-up, holds its breath before the drop, and hits hard when it lands.</p></div>
-    <div class="f"><div class="t">Lyrics &amp; text</div><h3>Lyrics that land on the beat</h3><p>Let the desktop app transcribe the vocals for you, load an .lrc, or tap the timing yourself. Then style every line with 11 text effects – in any font, including your own.</p><ul><li>Kick pump</li><li>Glitch</li><li>Chrome</li><li>Liquid glass</li><li>Typewriter</li><li>Neon outline</li></ul></div>
-    <div class="f"><div class="t">Look</div><h3>35 filters, palettes and your own media</h3><p>Stack filters, build a palette from one to three colors, or bring your own image, GIF or video. Drop your logo on top and every video carries your brand.</p><ul><li>VHS</li><li>CRT</li><li>Film</li><li>Datamosh</li><li>Oil Paint</li><li>Pixel Sort</li><li>Thermal</li><li>Radiation</li><li>+27 more</li></ul></div>
     <div class="f"><div class="t">Formats</div><h3>Every platform covered</h3><p>16:9 for YouTube. 9:16 for TikTok, Reels and Shorts. Export the full song or a 15- or 30-second clip, and grab any frame as a PNG thumbnail.</p></div>
     <div class="f"><div class="t">Export</div><h3>Smooth video, up to 4K at 60 fps</h3><p>The desktop app renders frame by frame on your graphics card in H.264 or HEVC. No dropped frames, no stutter, no watermark – on any computer.</p></div>
-    <div class="f"><div class="t">Live &amp; extras</div><h3>Scopes, live audio and party mode</h3><p>Seven meters right on the picture – spectrum, oscilloscope, vectorscope, LUFS and more. React live to anything playing on your PC, or go full screen in party mode. Save presets and switch between 13 themes.</p></div>
   </div>
 </section>
 
 <section id="try">
   <p class="kick">Try it</p>
   <h2>Test it on your own beat. Right here.</h2>
-  <p class="sub">The full web version, with a small watermark. Drop in a song or play the demo track. Effects marked <b>PRO</b> – the skull looks, Disc and eight filters – are yours to try live; exporting them takes the desktop app. Export works in Chrome and Edge.</p>
+  <p class="sub">The full web version, with a small watermark. Drop in a song or play the demo track.</p>
   <p class="warn">⚠ <b>Photosensitivity warning:</b> Afterhours VFX shows fast flashing lights that may trigger seizures in people with photosensitive epilepsy. Turn on <b>Calm</b> under Effects to reduce flashing. <a href="terms.html#flash">Read more</a></p>
   <div class="mobopen"><video autoplay muted loop playsinline preload="none"><source src="clips/hero.mp4" type="video/mp4"><source src="clips/hero.webm" type="video/webm"></video><div><p class="fine" style="margin:0">On a phone the app works best in its own tab.</p><a class="btn p" href="app.html">Open the web app</a></div></div>
   <iframe id="app" src="app.html" allow="fullscreen" allowfullscreen title="Afterhours VFX web version" loading="lazy"></iframe>
@@ -367,58 +387,24 @@ SHORTS CAPTION
 <section id="get">
   <p class="kick">Get it</p>
   <h2>Free in the browser. Full power on desktop.</h2>
-  <p class="sub">Start free in your browser. Go desktop when it is time to release – full quality, no watermark.</p>
-  <div class="tbl" role="table" aria-label="Web version compared with the desktop app">
-    <div class="r" role="row"><span role="columnheader"></span><span role="columnheader">Web version</span><span role="columnheader">Desktop app</span></div>
-    <div class="r" role="row"><span role="rowheader">Price</span><span role="cell">Free</span><span role="cell"><span data-price>$19.99</span>, one time</span></div>
-    <div class="r" role="row"><span role="rowheader">Runs on</span><span role="cell">Any modern browser</span><span role="cell">Windows 10/11</span></div>
-    <div class="r" role="row"><span role="rowheader">Watermark</span><span role="cell">Yes</span><span role="cell">No</span></div>
-    <div class="r" role="row"><span role="rowheader">Beat Pack</span><span role="cell">Yes – the files download one by one</span><span role="cell">Yes – straight into one folder per beat</span></div>
-    <div class="r" role="row"><span role="rowheader">Pro effects</span><span role="cell">Try them live</span><span role="cell">Export them</span></div>
-    <div class="r" role="row"><span role="rowheader">Video export</span><span role="cell">Quick export in Chrome/Edge</span><span role="cell">Rendered frame by frame, no dropped frames</span></div>
-    <div class="r" role="row"><span role="rowheader">Resolution</span><span role="cell">720p, 1080p</span><span role="cell">Up to 4K, 60 or 30 fps</span></div>
-    <div class="r" role="row"><span role="rowheader">Encoding</span><span role="cell">In the browser</span><span role="cell">On your graphics card, H.264 or HEVC</span></div>
-    <div class="r" role="row"><span role="rowheader">Auto-detect lyrics</span><span role="cell">–</span><span role="cell">Yes</span></div>
-  </div>
+  <p class="sub">Try it free in your browser. Get the desktop app for full quality, 4K and no watermark.</p>
   <div class="price">
     <div><div class="amt"><span data-price>$19.99</span><small>one-time · no subscription</small></div>
       <ul><li>Instant download</li><li>License key by email</li><li>Use it on up to 3 PCs</li><li>Your videos are yours, commercial use included</li></ul></div>
     <div class="cta"><a class="btn p" href="#" aria-disabled="true" id="dlbtn">Get Afterhours VFX</a></div>
   </div>
   <p class="fine" id="dlnote">Windows 10/11 · sold securely through Gumroad</p>
-  <details class="news"><summary>What’s new</summary><ul>
-    <li>📦 Beat Pack: YouTube video, Shorts, thumbnail and upload text in one click – with BPM, key and your links</li>
-    <li>Four beat looks – Trap, Drill, Lo-fi and EDM – each with its own feel</li>
-    <li>Halo: your own background picture or video loop, 8 animated Pro looks, title, spin, and drag to place</li>
-    <li>Simple view for new users – Pro shows every control</li>
-    <li>Swarm Terrain as one big flowing landscape</li>
-    <li>New scene: '97 – an analog video synth that loops seamlessly for Spotify Canvas</li>
-    <li>Upgraded Feedback, Demo, Swarm skull, Rain Window and Soap Bubble</li>
-    <li>◆ Type beat style pack and a Still button for 100% still pictures and overlays</li>
-    <li>Export 16:9 and 9:16 in one go, and Beat mix to cut between your videos on the beat</li>
-    <li>Lock Sift in place, and a Preview quality setting for smoother editing</li>
-    <li>Your own fonts: load .ttf, .otf or .woff and use them in every text</li>
-    <li>Automate as many filters as you like on the timeline</li>
-    <li>Frame: pick the Swarm shape inside – size it, spin it, turn it by hand</li>
-    <li>Cleaner highlights in Orbits and Void – color instead of blown-out white</li>
-    <li>Fold away panels for more room on the timeline</li>
-    <li>35 filters, now including Sift, Riso, Cyanotype and Fluted Glass</li>
-  </ul></details>
+  
 </section>
 
 <section id="faq">
   <p class="kick">FAQ</p>
-  <h2>Good to know</h2>
+  <h2>Good to know.</h2>
   <div class="faq">
     <details><summary>What is a Beat Pack?</summary><p>One click that makes everything you need to post a beat: the full YouTube video (16:9), 1–3 Shorts cut from the drops (9:16), a thumbnail, and a text file with the YouTube title, description, tags and a Shorts caption. Your links and settings are remembered, so the next beat takes seconds.</p></details>
-    <details><summary>Does it find the BPM by itself?</summary><p>Yes. It listens to the beat and works out the tempo from the kicks and snares. Sometimes it guesses half or double – you can always change it before the pack is made. You can also add the key.</p></details>
     <details><summary>Is it a subscription?</summary><p>No. You pay <span data-price>$19.99</span> once and the desktop app is yours to keep. The web version is free to use.</p></details>
     <details><summary>What happens after I buy?</summary><p>Gumroad sends you the download link and a license key right away. Install the app, paste the key, and you are ready. One key works on up to 3 computers that you use yourself.</p></details>
     <details><summary>Can I use the videos commercially?</summary><p>Yes. Videos you make with Afterhours VFX are yours: music releases, client work, ads and social media. You just need the rights to the music and media you put in.</p></details>
-    <details><summary>Will it run on my PC?</summary><p>It runs on Windows 10 and 11. A dedicated graphics card makes exports much faster, but it is not required. Try the free web version first. If the desktop app does not run on your computer, email within 14 days and you get a full refund.</p></details>
-    <details><summary>Windows says “Windows protected your PC”. Is it safe?</summary><p>Yes. Afterhours VFX is a new app from an independent maker, and Windows shows this warning for programs it has not seen many times yet. Download it only from the Gumroad link on this page, then click <b>More info</b> → <b>Run anyway</b>. If anything feels off, email me before you install – and the 14-day refund applies.</p></details>
-    <details><summary>Can I make a classic type beat video?</summary><p>Yes. Use Beat Pack with the Halo looks, or load your cover picture, pick the <b>◆ Type beat</b> style pack under Presets, and export. The picture stays 100% still with a soft fade in and out – or use any scene if you want the beat to drive the visuals. Videos are made in 16:9 for YouTube and 9:16 for TikTok and Reels, and you can export both at once.</p></details>
-    <details><summary>Is there a Mac version?</summary><p>Not yet for desktop. The web version runs on a Mac in Chrome or Edge, with export up to 1080p.</p></details>
     <details><summary>Is my music uploaded anywhere?</summary><p>No. Everything happens on your own computer. Your songs, images and videos never leave it. The microphone is only used when you turn on Live audio.</p></details>
     <details><summary>The visuals flash a lot. Can I tone it down?</summary><p>Yes. Turn on Calm under Effects, lower the Flash knob, or use a calmer scene. If you publish videos with flashing, consider adding a warning for your viewers.</p></details>
   </div>
