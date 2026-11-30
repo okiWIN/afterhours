@@ -218,6 +218,7 @@ nav .buy{border-color:#2b4570;box-shadow:0 0 14px #3d7ed622 inset}
 .pk.wide{grid-area:w}.pk.tall{grid-area:t}.pk:not(.wide):not(.tall):not(.txt){grid-area:th}.pk.txt{grid-area:tx}
 .pk img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;background:#000}
 .pk.wide img{aspect-ratio:auto;flex:1;min-height:240px}
+.pk.wide video{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;background:#000;flex:1;min-height:240px}
 .pk.tall video{width:100%;aspect-ratio:9/16;object-fit:cover;display:block;background:#000;flex:1}
 .pk pre{margin:0;padding:12px 14px;font:11px/1.5 var(--mono,ui-monospace),monospace;color:#cfe3ff;background:#060a16;white-space:pre-wrap;word-break:break-word;flex:1;border-bottom:1px solid var(--line)}
 .pk figcaption{padding:12px 14px 14px}
@@ -331,7 +332,7 @@ footer{margin-top:120px!important}
   <h2>Everything you need to post a beat. In one click.</h2>
   <p class="sub">Made straight from the app with one of my own beats – no mockups.</p>
   <div class="packg">
-    <figure class="pk wide"><img src="shots/bp-youtube.jpg" alt="The YouTube video: a Halo visualizer with logo, smoke background and the beat title" loading="lazy"><figcaption><h3>YouTube video · 16:9</h3><p>The whole beat, with visuals that hit on every kick and drop. Up to 4K in the desktop app.</p></figcaption></figure>
+    <figure class="pk wide"><video autoplay muted loop playsinline preload="none" poster="shots/bp-youtube.jpg" aria-label="The YouTube video: a Halo visualizer with logo, smoke background and the beat title"><source src="clips/bp-youtube.mp4" type="video/mp4"></video><figcaption><h3>YouTube video · 16:9</h3><p>The whole beat, with visuals that hit on every kick and drop. Up to 4K in the desktop app.</p></figcaption></figure>
     <figure class="pk tall"><video autoplay muted loop playsinline preload="none" poster="shots/bp-short.jpg"><source src="clips/bp-short.mp4" type="video/mp4"></video><figcaption><h3>Shorts · 9:16</h3><p>1–3 Shorts of 15, 30 or 60 seconds, cut from the drops. Optional “Full beat on my channel” at the bottom.</p></figcaption></figure>
     <figure class="pk"><img src="shots/bp-thumb.jpg" alt="Thumbnail made by Beat Pack: logo and visuals from the drop" loading="lazy"><figcaption><h3>Thumbnail</h3><p>1920×1080, under 2 MB. A clean frame from the video – just your logo and the visuals.</p></figcaption></figure>
     <figure class="pk txt"><pre id="bptxt">YOUTUBE TITLE
