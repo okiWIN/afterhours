@@ -290,13 +290,39 @@ header.top nav a.buy{border-radius:999px!important;background:#fff!important;col
 #try iframe{border-radius:24px!important;border:1px solid #ffffff14!important}
 footer{margin-top:120px!important}
 </style>
+<style>/* v646: mindre «mal»-preg */
+.hero h1 em,.hero h1 em *{color:#fff!important}
+.hnote{margin:28px 0 0;font-size:14px;line-height:1.5;color:#ffffffb3;max-width:46ch}
+.maker{max-width:640px}
+.maker p{font-size:17px;line-height:1.65;color:#ffffffc4;margin:14px 0 0}
+</style>
+<script>document.documentElement.classList.add('js')</script>
+<style>/* v647: showreel, nye klipp, diskret innglidning (følger «reduser bevegelse») */
+.reel{padding-block:56px 0!important}
+.reelv{position:relative;border:1px solid #1a2640;border-radius:18px;overflow:hidden;background:#000;box-shadow:0 30px 80px -30px #2f6fd655}
+.reelv video{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
+.rpp{position:absolute;right:14px;bottom:14px;font:600 13px/1 var(--body);color:#fff;background:#05070dcc;border:1px solid #ffffff33;border-radius:999px;padding:9px 14px;min-height:36px;cursor:pointer;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);transition:background .2s,border-color .2s}
+.rpp:hover{background:#0b1020;border-color:#ffffff66}
+.rpp:focus-visible{outline:2px solid #8cc8ff;outline-offset:2px}
+.reelc{color:var(--mut);font-size:14px;margin:12px 2px 0}
+.look.w2{grid-column:span 2}
+.fgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.ctl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.fgrid .look video{aspect-ratio:16/9}
+.ctl .look video{aspect-ratio:960/636;object-fit:cover}
+@media(max-width:900px){.look.w2{grid-column:span 1}.fgrid,.ctl{grid-template-columns:1fr}}
+html.js .rv{opacity:0;transform:translateY(12px);transition:opacity .4s cubic-bezier(.2,.7,.2,1),transform .4s cubic-bezier(.2,.7,.2,1)}
+html.js .rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){html.js .rv{opacity:1;transform:none;transition:none}}
+/* v651: rolig – navnet ligger på klippet */.looks .look,.fgrid .look{position:relative}.looks .look figcaption,.fgrid .look figcaption{position:absolute;left:0;right:0;bottom:0;padding:28px 14px 11px;background:linear-gradient(transparent,#000a);pointer-events:none}.looks .look h3,.fgrid .look h3{margin:0;color:#fff;text-shadow:0 1px 6px #000c}.look.big video,.look.big img{height:100%}@media(max-width:900px){.look.big video,.look.big img{height:auto}}
+</style>
 </head>
 <body>
 <div class="wrap">
 <div class="grain" aria-hidden="true"></div>
 <header class="top">
   <a class="brand" href="#"><img src="logo-mark.png" alt="" width="38" height="38"><span>Afterhours <i>VFX</i></span></a>
-  <nav aria-label="Main"><a href="#how">How it works</a><a href="#pack">Beat Pack</a><a href="#looks">Looks</a><a href="#features">Features</a><a href="#faq">FAQ</a><a class="buy" href="#get" data-buy>Get it</a></nav>
+  <nav aria-label="Main"><a href="#how">How it works</a><a href="#pack">Beat Pack</a><a href="#looks">Looks</a><a href="#faq">FAQ</a><a class="buy" href="#get" data-buy>Get it</a></nav>
 </header>
 
 <div class="hero">
@@ -305,80 +331,79 @@ footer{margin-top:120px!important}
   <div class="shade"></div>
   
   <div class="in">
-    <span class="eyebrow"><b>New</b>Beat Pack for producers</span>
     <h1><span class="l">Drop the beat.</span> <span class="l"><em>Post the pack.</em></span></h1>
-    <p class="lead">Drop a beat, pick a look, click once. You get the YouTube video, Shorts from the drops, a thumbnail and the upload text – in minutes, not an evening.</p>
+    <p class="lead">Drop a beat, pick a look, click once. Get the YouTube video, Shorts, a thumbnail and the upload text in minutes.</p>
     <div class="cta">
-      <a class="btn p" href="#try">Try it free <span class="ar" aria-hidden="true"><svg viewBox="0 0 16 16" width="12" height="12"><path d="M4 12L12 4M6 4h6v6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+      <a class="btn p" href="#try">Try it free</a>
       <a class="btn s" href="#get" data-buy>Get the desktop app</a>
     </div>
-    <ul class="hstats" aria-label="At a glance"><li><b>16:9 · 9:16</b><span>video and Shorts</span></li><li><b>1 click</b><span>from beat to upload</span></li><li><b>$19.99</b><span>once, no subscription</span></li></ul>
+    <p class="hnote"><span data-price>$19.99</span> once. No subscription.</p>
   </div>
 </div>
 
 <section id="how">
-  <p class="kick">How it works</p>
   <h2>Three clicks from beat to upload.</h2>
-  <p class="sub">No timeline. No keyframes. No editing skills. Your beat runs the show.</p>
   <div class="steps">
-    <div class="step"><b>1</b><h3>Drop your beat</h3><p>MP3, WAV or M4A. Afterhours finds the BPM, the build-ups and the drops on its own.</p></div>
-    <div class="step"><b>2</b><h3>Pick a look</h3><p>Trap, Drill, Lo-fi or EDM – each with its own feel. Add your logo, a background or one of the animated Pro looks, and your title.</p></div>
-    <div class="step"><b>3</b><h3>Click Beat Pack</h3><p>Name the beat, check the BPM, and the whole pack is exported – into one folder per beat in the desktop app.</p></div>
+    <div class="step"><b>1</b><h3>Drop your beat</h3><p>MP3, WAV or M4A. It finds the BPM and the drops.</p></div>
+    <div class="step"><b>2</b><h3>Pick a look</h3><p>Trap, Drill, Lo-fi or EDM. Add your logo and title.</p></div>
+    <div class="step"><b>3</b><h3>Click Beat Pack</h3><p>The whole pack lands in one folder.</p></div>
   </div>
 </section>
 
 <section id="pack">
-  <p class="kick">Beat Pack</p>
   <h2>Everything you need to post a beat. In one click.</h2>
-  <p class="sub">Made straight from the app with one of my own beats – no mockups.</p>
+  <p class="sub">Made in the app with one of my own beats.</p>
   <div class="packg">
-    <figure class="pk wide"><video autoplay muted loop playsinline preload="none" poster="shots/bp-youtube.jpg" aria-label="The YouTube video: a Halo visualizer with logo, smoke background and the beat title"><source src="clips/bp-youtube.mp4" type="video/mp4"></video><figcaption><h3>YouTube video · 16:9</h3><p>The whole beat, with visuals that hit on every kick and drop. Up to 4K in the desktop app.</p></figcaption></figure>
-    <figure class="pk tall"><video autoplay muted loop playsinline preload="none" poster="shots/bp-short.jpg"><source src="clips/bp-short.mp4" type="video/mp4"></video><figcaption><h3>Shorts · 9:16</h3><p>1–3 Shorts of 15, 30 or 60 seconds, cut from the drops. Optional “Full beat on my channel” at the bottom.</p></figcaption></figure>
-    <figure class="pk"><img src="shots/bp-thumb.jpg" alt="Thumbnail made by Beat Pack: logo and visuals from the drop" loading="lazy"><figcaption><h3>Thumbnail</h3><p>1920×1080, under 2 MB. A clean frame from the video – just your logo and the visuals.</p></figcaption></figure>
+    <figure class="pk wide"><video autoplay muted loop playsinline preload="none" poster="shots/bp-youtube.jpg" aria-label="The YouTube video: a Halo visualizer with logo, smoke background and the beat title"><source src="clips/bp-youtube.mp4" type="video/mp4"></video><figcaption><h3>YouTube video (16:9)</h3><p>The full beat, up to 4K.</p></figcaption></figure>
+    <figure class="pk tall"><video autoplay muted loop playsinline preload="none" poster="shots/bp-short.jpg"><source src="clips/bp-short.mp4" type="video/mp4"></video><figcaption><h3>Shorts (9:16)</h3><p>15, 30 or 60 seconds, cut from the drops.</p></figcaption></figure>
+    <figure class="pk"><img src="shots/bp-thumb.jpg" alt="Thumbnail made by Beat Pack: logo and visuals from the drop" loading="lazy"><figcaption><h3>Thumbnail</h3><p>A clean frame, ready for YouTube.</p></figcaption></figure>
     <figure class="pk txt"><pre id="bptxt">YOUTUBE TITLE
 Trap Type Beat 2026 - "NIGHT DRIVE" (140 BPM)
 
 💰 Buy / lease: your-beat-store.com
-📩 Contact: you@email.com
 
 TAGS
-trap type beat, trap beat, trap instrumental,
-type beat 2026, instrumental, beats …
-
-SHORTS CAPTION
-"NIGHT DRIVE" – trap type beat 🔥 #shorts</pre><figcaption><h3>Upload text</h3><p>Title, description with your links, tags and a Shorts caption – ready to paste. Edit the title and style any way you like.</p></figcaption></figure>
+trap type beat, trap beat, type beat 2026 …</pre><figcaption><h3>Upload text</h3><p>Title, links, tags and caption, ready to paste.</p></figcaption></figure>
   </div>
 </section>
 
 
 <section id="looks">
-  <p class="kick">Looks</p>
   <h2>One beat, many worlds.</h2>
-  <p class="sub">Fourteen scenes and 35 filters, all straight from the app.</p>
+  <p class="sub">16 scenes, all straight from the app.</p>
   <div class="looks">
-    <figure class="look big"><img src="shots/fractal.jpg" alt="Fractal scene: an endless dive into a glowing fractal" loading="lazy"><figcaption><h3>Fractal</h3><p>An endless dive that accelerates with your track. Pick the pattern – seahorse, starfish, lightning and more.</p></figcaption></figure>
-    <figure class="look"><video autoplay muted loop playsinline preload="none" poster="shots/tunnel.jpg"><source src="clips/tunnel.mp4" type="video/mp4"><source src="clips/tunnel.webm" type="video/webm"></video><figcaption><h3>Tunnel</h3><p>Neon rings you fly through, reshaping as the song builds.</p></figcaption></figure>
-    <figure class="look"><video autoplay muted loop playsinline preload="none"><source src="clips/orbits.mp4" type="video/mp4"><source src="clips/orbits.webm" type="video/webm"></video><figcaption><h3>Orbits</h3><p>Layers of sacred geometry, spinning to the groove.</p></figcaption></figure>
-    <figure class="look"><video autoplay muted loop playsinline preload="none"><source src="clips/hyper.mp4" type="video/mp4"><source src="clips/hyper.webm" type="video/webm"></video><figcaption><h3>Hyperspace</h3><p>From still stars to lightspeed – with your lyrics riding on top.</p></figcaption></figure>
-    <figure class="look"><video autoplay muted loop playsinline preload="none"><source src="clips/void.mp4" type="video/mp4"><source src="clips/void.webm" type="video/webm"></video><figcaption><h3>Void</h3><p>Hard-cut title cards and an eclipse, slammed on every kick and snare.</p></figcaption></figure>
+    <figure class="look big"><video autoplay muted loop playsinline preload="none" poster="shots/sk-fractal.jpg" aria-label="Fractal scene: an endless dive into a glowing fractal"><source src="clips/sk-fractal.mp4" type="video/mp4"></video><figcaption><h3>Fractal</h3></figcaption></figure>
+    <figure class="look"><video autoplay muted loop playsinline preload="none" poster="shots/sk-skull.jpg" aria-label="Organic scene: a liquid chrome skull"><source src="clips/sk-skull.mp4" type="video/mp4"></video><figcaption><h3>Chrome skull</h3></figcaption></figure>
+    <figure class="look"><video autoplay muted loop playsinline preload="none" poster="shots/sk-tunnel.jpg" aria-label="Tunnel scene: neon rings"><source src="clips/sk-tunnel.mp4" type="video/mp4"></video><figcaption><h3>Tunnel</h3></figcaption></figure>
+    <figure class="look"><video autoplay muted loop playsinline preload="none" poster="shots/sk-orbits.jpg" aria-label="Orbits scene: glowing patterns"><source src="clips/sk-orbits.mp4" type="video/mp4"></video><figcaption><h3>Orbits</h3></figcaption></figure>
+    <figure class="look"><video autoplay muted loop playsinline preload="none" poster="shots/sk-hyper.jpg" aria-label="Hyperspace scene: stars stretching to lightspeed"><source src="clips/sk-hyper.mp4" type="video/mp4"></video><figcaption><h3>Hyperspace</h3></figcaption></figure>
+    <figure class="look w2"><video autoplay muted loop playsinline preload="none" poster="shots/sk-void.jpg" aria-label="Void scene: a glitching title card"><source src="clips/sk-void.mp4" type="video/mp4"></video><figcaption><h3>Void</h3></figcaption></figure>
+    <figure class="look w2"><video autoplay muted loop playsinline preload="none" poster="shots/sk-halo.jpg" aria-label="Halo scene: a circular spectrum around the logo"><source src="clips/sk-halo.mp4" type="video/mp4"></video><figcaption><h3>Halo</h3></figcaption></figure>
   </div>
 </section>
 
-<section id="features">
-  <p class="kick">Made for music</p>
-  <h2>Built for release day.</h2>
-  
-  <div class="feat">
-    <div class="f"><div class="t">Sync</div><h3>It moves like your track, not like a metronome</h3><p>Kick, snare, claps and melody each drive their own movement. It feels the build-up, holds its breath before the drop, and hits hard when it lands.</p></div>
-    <div class="f"><div class="t">Formats</div><h3>Every platform covered</h3><p>16:9 for YouTube. 9:16 for TikTok, Reels and Shorts. Export the full song or a 15- or 30-second clip, and grab any frame as a PNG thumbnail.</p></div>
-    <div class="f"><div class="t">Export</div><h3>Smooth video, up to 4K at 60 fps</h3><p>The desktop app renders frame by frame on your graphics card in H.264 or HEVC. No dropped frames, no stutter, no watermark – on any computer.</p></div>
+<section id="filters">
+  <h2>56 filters. One click each.</h2>
+  <p class="sub">Stack them, or let them change on the timeline.</p>
+  <div class="fgrid">
+    <figure class="look"><video autoplay muted loop playsinline preload="none" poster="shots/fx-xerox.jpg" aria-label="Xerox filter on the Spectra scene"><source src="clips/fx-xerox.mp4" type="video/mp4"></video><figcaption><h3>Xerox</h3></figcaption></figure>
+    <figure class="look"><video autoplay muted loop playsinline preload="none" poster="shots/fx-shatter.jpg" aria-label="Shatter filter on the Feedback scene"><source src="clips/fx-shatter.mp4" type="video/mp4"></video><figcaption><h3>Shatter</h3></figcaption></figure>
+    <figure class="look"><video autoplay muted loop playsinline preload="none" poster="shots/fx-sift.jpg" aria-label="Sift filter on the Demo scene"><source src="clips/fx-sift.mp4" type="video/mp4"></video><figcaption><h3>Sift</h3></figcaption></figure>
+  </div>
+</section>
+
+<section id="control">
+  <h2>Let it run. Or take the wheel.</h2>
+  <p class="sub">It follows your beat on its own. The controls are there when you want them.</p>
+  <div class="ctl">
+    <figure class="look"><video autoplay muted loop playsinline preload="none" poster="shots/ui-timeline.jpg" aria-label="The timeline in the app: scene changes every 8 bars and the playhead moving"><source src="clips/ui-timeline.mp4" type="video/mp4"></video><figcaption><h3>Timeline</h3><p>Scene changes every 8 bars in one click. Automate any knob.</p></figcaption></figure>
+    <figure class="look"><video autoplay muted loop playsinline preload="none" poster="shots/ui-media.jpg" aria-label="Media scene: a video with a logo overlay on top"><source src="clips/ui-media.mp4" type="video/mp4"></video><figcaption><h3>Your media and overlays</h3><p>Your own video or picture, with your logo on top.</p></figcaption></figure>
   </div>
 </section>
 
 <section id="try">
-  <p class="kick">Try it</p>
   <h2>Test it on your own beat. Right here.</h2>
-  <p class="sub">The full web version, with a small watermark. Drop in a song or play the demo track.</p>
+  <p class="sub">Free, with a small watermark.</p>
   <p class="warn">⚠ <b>Photosensitivity warning:</b> Afterhours VFX shows fast flashing lights that may trigger seizures in people with photosensitive epilepsy. Turn on <b>Calm</b> under Effects to reduce flashing. <a href="terms.html#flash">Read more</a></p>
   <div class="mobopen"><video autoplay muted loop playsinline preload="none"><source src="clips/hero.mp4" type="video/mp4"><source src="clips/hero.webm" type="video/webm"></video><div><p class="fine" style="margin:0">On a phone the app works best in its own tab.</p><a class="btn p" href="app.html">Open the web app</a></div></div>
   <iframe id="app" src="app.html" allow="fullscreen" allowfullscreen title="Afterhours VFX web version" loading="lazy"></iframe>
@@ -386,23 +411,25 @@ SHORTS CAPTION
 </section>
 
 <section id="get">
-  <p class="kick">Get it</p>
   <h2>Free in the browser. Full power on desktop.</h2>
-  <p class="sub">Try it free in your browser. Get the desktop app for full quality, 4K and no watermark.</p>
+  <p class="sub">The desktop app adds 4K and removes the watermark.</p>
   <div class="price">
-    <div><div class="amt"><span data-price>$19.99</span><small>one-time · no subscription</small></div>
+    <div><div class="amt"><span data-price>$19.99</span><small>once, no subscription</small></div>
       <ul><li>Instant download</li><li>License key by email</li><li>Use it on up to 3 PCs</li><li>Your videos are yours, commercial use included</li></ul></div>
     <div class="cta"><a class="btn p" href="#" aria-disabled="true" id="dlbtn">Get Afterhours VFX</a></div>
   </div>
-  <p class="fine" id="dlnote">Windows 10/11 · sold securely through Gumroad</p>
+  <p class="fine" id="dlnote">For Windows 10 and 11. Sold securely through Gumroad.</p>
   
 </section>
 
+<section id="maker" class="maker">
+  <h2>Made by a producer in Oslo.</h2>
+  <p>Hi! I'm Oscar, and I make beats too. I wanted visuals for my own music, so I built Afterhours for myself. Now I'm sharing it. They say the best gift is something you'd want yourself, so why not share it with the world? Hope you have fun with it. Peace.</p>
+</section>
+
 <section id="faq">
-  <p class="kick">FAQ</p>
   <h2>Good to know.</h2>
   <div class="faq">
-    <details><summary>What is a Beat Pack?</summary><p>One click that makes everything you need to post a beat: the full YouTube video (16:9), 1–3 Shorts cut from the drops (9:16), a thumbnail, and a text file with the YouTube title, description, tags and a Shorts caption. Your links and settings are remembered, so the next beat takes seconds.</p></details>
     <details><summary>Is it a subscription?</summary><p>No. You pay <span data-price>$19.99</span> once and the desktop app is yours to keep. The web version is free to use.</p></details>
     <details><summary>What happens after I buy?</summary><p>Gumroad sends you the download link and a license key right away. Install the app, paste the key, and you are ready. One key works on up to 3 computers that you use yourself.</p></details>
     <details><summary>Can I use the videos commercially?</summary><p>Yes. Videos you make with Afterhours VFX are yours: music releases, client work, ads and social media. You just need the rights to the music and media you put in.</p></details>
@@ -415,7 +442,7 @@ SHORTS CAPTION
   <img src="logo-bw.png" alt="Afterhours VFX logo" width="200" height="200" loading="lazy">
   <div>
     <h2>Make your next upload in minutes.</h2>
-    <p>Try Beat Pack free on your own beat tonight. Like what you see? Get the desktop app – no watermark, up to 4K, and every pack straight into its own folder.</p>
+    <p>Try it free on your own beat tonight.</p>
     <div class="cta"><a class="btn p" href="#try">Try it free</a><a class="btn s" href="#get" data-buy>Get the desktop app</a></div>
   </div>
 </div>
@@ -423,7 +450,7 @@ SHORTS CAPTION
 <footer>
   <div class="row"><span>Afterhours VFX is made by Oscar Kilic Sordal in Oslo, Norway.</span><a class="donate" data-donate hidden target="_blank" rel="noopener"><b>♥</b> Support on PayPal</a></div>
   <div class="row"><a href="https://www.tiktok.com/@afterhours_vfx" target="_blank" rel="noopener">TikTok @afterhours_vfx</a><a href="https://www.instagram.com/afterhours_vfx/" target="_blank" rel="noopener">Instagram @afterhours_vfx</a><a href="mailto:the.afterhours.vfx@gmail.com">the.afterhours.vfx@gmail.com</a></div>
-  <div class="row"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="licenses.html">Licenses</a><span>Your music stays on your device. Nothing is uploaded.</span></div>
+  <div class="row"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="licenses.html">Licenses</a></div>
 </footer>
 </div>
 
@@ -440,13 +467,22 @@ var BUY_PRICE='$19.99';
   if(BUY_URL){
     b.href=BUY_URL;b.target='_blank';b.rel='noopener';b.removeAttribute('aria-disabled');b.textContent='Get Afterhours VFX – '+BUY_PRICE;
     document.querySelectorAll('[data-buy]').forEach(function(a){if(a.classList.contains('buy'))a.textContent='Get it – '+BUY_PRICE;else a.textContent='Get the desktop app – '+BUY_PRICE});
-  }else{b.textContent='Coming soon';n.textContent='Windows 10/11 · coming soon';b.addEventListener('click',function(e){e.preventDefault()})}
+  }else{b.textContent='Coming soon';n.textContent='For Windows 10 and 11. Coming soon.';b.addEventListener('click',function(e){e.preventDefault()})}
   /* videoer spiller bare når de er synlige, og står stille ved «reduce motion» */
   var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
   var vids=document.querySelectorAll('video');
   if(reduce){vids.forEach(function(v){v.removeAttribute('autoplay');v.pause()});return}
-  if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){var v=e.target;if(e.isIntersecting){if(v.preload==='none')v.preload='auto';var p=v.play();p&&p.catch&&p.catch(function(){})}else v.pause()})},{threshold:.15});vids.forEach(function(v){io.observe(v)})}
+  if('IntersectionObserver' in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){var v=e.target;if(e.isIntersecting){if(v.preload==='none')v.preload='auto';if(v.dataset.user==='1')return;var p=v.play();p&&p.catch&&p.catch(function(){})}else v.pause()})},{threshold:.15});vids.forEach(function(v){io.observe(v)})}
 })();
+</script>
+<script>/* v647: pause/spill for showreelen + diskret innglidning når seksjoner kommer til syne */
+(function(){var v=document.getElementById('reelv'),b=document.querySelector('.rpp');
+  if(v&&b){var set=function(){var p=v.paused;b.textContent=p?'Play':'Pause';b.setAttribute('aria-pressed',p?'true':'false')};
+    b.addEventListener('click',function(){v.dataset.user=v.paused?'':'1';if(v.paused)v.play();else v.pause();setTimeout(set,50)});v.addEventListener('play',set);v.addEventListener('pause',set);set()}
+  if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.remove('js');return}
+  var els=[];document.querySelectorAll('section>h2,section>.sub,.reelv,.steps>*,.packg>*,.looks>*,.fgrid>*,.ctl>*,.feat>*,.price,.faq,.final').forEach(function(e){e.classList.add('rv');els.push(e)});
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var el=e.target,p=el.parentElement,i=p?Array.prototype.indexOf.call(p.children,el):0;el.style.transitionDelay=Math.min(i,5)*60+'ms';el.classList.add('in');io.unobserve(el)}})},{rootMargin:'0px 0px -8% 0px'});
+  els.forEach(function(e){io.observe(e)})})();
 </script>
 </body>
 </html>
