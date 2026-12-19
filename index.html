@@ -316,13 +316,31 @@ html.js .rv.in{opacity:1;transform:none}
 @media(prefers-reduced-motion:reduce){html.js .rv{opacity:1;transform:none;transition:none}}
 /* v651: rolig – navnet ligger på klippet */.looks .look,.fgrid .look{position:relative}.looks .look figcaption,.fgrid .look figcaption{position:absolute;left:0;right:0;bottom:0;padding:28px 14px 11px;background:linear-gradient(transparent,#000a);pointer-events:none}.looks .look h3,.fgrid .look h3{margin:0;color:#fff;text-shadow:0 1px 6px #000c}.look.big video,.look.big img{height:100%}@media(max-width:900px){.look.big video,.look.big img{height:auto}}
 </style>
+<style>/* v690: appen tidlig, flere funksjoner, tydelige Pro-grenser */
+.unit{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(28px,5vw,64px);align-items:center}
+.unit .sub{margin-bottom:28px!important}
+.parts{margin:0 0 30px;display:grid;gap:0;border-top:1px solid #ffffff14}
+.parts>div{display:grid;grid-template-columns:9.5rem 1fr;gap:16px;padding:14px 0;border-bottom:1px solid #ffffff14}
+.parts dt{font:500 13px/1.45 var(--display);letter-spacing:.04em;color:#fff}
+.parts dd{margin:0;color:#ffffffa0;font-size:15px;line-height:1.5}
+.unitimg{margin:0;border-radius:24px;overflow:hidden;border:1px solid #ffffff14;background:#000;box-shadow:0 40px 90px -30px #2f6fd655}
+.unitimg img{display:block;width:100%;height:auto}
+.feat .f h3{font-size:18px}
+.look .tag{position:absolute;left:10px;top:10px;z-index:2;font:500 10px/1 var(--mono,monospace);letter-spacing:.14em;text-transform:uppercase;padding:6px 9px;border-radius:999px;background:#05070dcc;border:1px solid #ffd36b66;color:#ffd36b}
+.protag{display:inline-block;font:500 10px/1.6 var(--mono,monospace);letter-spacing:.12em;text-transform:uppercase;padding:0 7px;border-radius:999px;border:1px solid #ffd36b66;color:#ffd36b;vertical-align:2px}
+#get .tbl{margin-bottom:8px}
+#get .tbl .r>*:not(:first-child){color:#ffffffd0}
+#get .tbl .r>*:last-child{color:#fff}
+@media(max-width:900px){.unit{grid-template-columns:1fr}.unitimg{order:-1;max-width:560px}}
+@media(max-width:560px){.parts>div{grid-template-columns:1fr;gap:4px}}
+</style>
 </head>
 <body>
 <div class="wrap">
 <div class="grain" aria-hidden="true"></div>
 <header class="top">
   <a class="brand" href="#"><img src="logo-mark.png" alt="" width="38" height="38"><span>Afterhours <i>VFX</i></span></a>
-  <nav aria-label="Main"><a href="#how">How it works</a><a href="#pack">Beat Pack</a><a href="#looks">Looks</a><a href="#faq">FAQ</a><a class="buy" href="#get" data-buy>Get it</a></nav>
+  <nav aria-label="Main"><a href="#unit">The app</a><a href="#pack">Beat Pack</a><a href="#features">Features</a><a href="#looks">Looks</a><a href="#faq">FAQ</a><a class="buy" href="#get" data-buy>Get it</a></nav>
 </header>
 
 <div class="hero">
@@ -340,6 +358,24 @@ html.js .rv.in{opacity:1;transform:none}
     <p class="hnote"><span data-price>$19.99</span> once. No subscription.</p>
   </div>
 </div>
+
+<section id="unit">
+  <div class="unit">
+    <div class="ut">
+      <p class="kick">The app</p>
+      <h2>It looks like hardware. It plays like it too.</h2>
+      <p class="sub">Scene keys, knobs, faders and an effects rack, built to be played while the beat runs. This is a real screenshot of the app, not a mockup.</p>
+      <dl class="parts">
+        <div><dt>Scene keys</dt><dd>18 scenes. Star the ones you use, or press Surprise for a new look.</dd></div>
+        <div><dt>Knobs and faders</dt><dd>Intensity, blur and glow, with live level meters. Right-click any knob to automate it.</dd></div>
+        <div><dt>Effects rack</dt><dd>Impact, Snare, Hats, Chords and Clarity each listen to their own part of the beat.</dd></div>
+        <div><dt>Timeline</dt><dd>Scene changes, cuts, lyrics and automation, locked to the bars.</dd></div>
+      </dl>
+      <a class="btn s" href="#try">Play with it right here</a>
+    </div>
+    <figure class="unitimg"><img src="shots/ui-unit.jpg" width="1400" height="1766" alt="The Afterhours VFX app: a dark hardware-style unit with the Halo scene on screen, filter and effects controls, scene keys, Intensity and Blur knobs, level meters, transport buttons and the timeline" loading="lazy" decoding="async"></figure>
+  </div>
+</section>
 
 <section id="how">
   <h2>Three clicks from beat to upload.</h2>
@@ -370,7 +406,7 @@ trap type beat, trap beat, type beat 2026 …</pre><figcaption><h3>Upload text</
 
 <section id="looks">
   <h2>One beat, many worlds.</h2>
-  <p class="sub">16 scenes, all straight from the app.</p>
+  <p class="sub">18 scenes, all straight from the app.</p>
   <div class="looks">
     <figure class="look big"><video autoplay muted loop playsinline preload="none" poster="shots/sk-fractal.jpg" aria-label="Fractal scene: an endless dive into a glowing fractal"><source src="clips/sk-fractal.mp4" type="video/mp4"></video><figcaption><h3>Fractal</h3></figcaption></figure>
     <figure class="look"><video autoplay muted loop playsinline preload="none" poster="shots/sk-skull.jpg" aria-label="Organic scene: a liquid chrome skull"><source src="clips/sk-skull.mp4" type="video/mp4"></video><figcaption><h3>Chrome skull</h3></figcaption></figure>
@@ -384,11 +420,11 @@ trap type beat, trap beat, type beat 2026 …</pre><figcaption><h3>Upload text</
 
 <section id="filters">
   <h2>57 filters. One click each.</h2>
-  <p class="sub">Stack them, or let them change on the timeline.</p>
+  <p class="sub">Stack them, or let them change on the timeline. Filters marked <span class="protag">Pro</span> are free to try in the browser. Exporting them needs the desktop app.</p>
   <div class="fgrid">
-    <figure class="look"><video autoplay muted loop playsinline preload="none" poster="shots/fx-xerox.jpg" aria-label="Xerox filter on the Spectra scene"><source src="clips/fx-xerox.mp4" type="video/mp4"></video><figcaption><h3>Xerox</h3></figcaption></figure>
+    <figure class="look"><video autoplay muted loop playsinline preload="none" poster="shots/fx-xerox.jpg" aria-label="Xerox filter on the Spectra scene"><source src="clips/fx-xerox.mp4" type="video/mp4"></video><span class="tag pro">Pro</span><figcaption><h3>Xerox</h3></figcaption></figure>
     <figure class="look"><video autoplay muted loop playsinline preload="none" poster="shots/fx-shatter.jpg" aria-label="Shatter filter on the Feedback scene"><source src="clips/fx-shatter.mp4" type="video/mp4"></video><figcaption><h3>Shatter</h3></figcaption></figure>
-    <figure class="look"><video autoplay muted loop playsinline preload="none" poster="shots/fx-sift.jpg" aria-label="Sift filter on the Demo scene"><source src="clips/fx-sift.mp4" type="video/mp4"></video><figcaption><h3>Sift</h3></figcaption></figure>
+    <figure class="look"><video autoplay muted loop playsinline preload="none" poster="shots/fx-sift.jpg" aria-label="Sift filter on the Demo scene"><source src="clips/fx-sift.mp4" type="video/mp4"></video><span class="tag pro">Pro</span><figcaption><h3>Sift</h3></figcaption></figure>
   </div>
 </section>
 
@@ -398,6 +434,23 @@ trap type beat, trap beat, type beat 2026 …</pre><figcaption><h3>Upload text</
   <div class="ctl">
     <figure class="look"><video autoplay muted loop playsinline preload="none" poster="shots/ui-timeline.jpg" aria-label="The timeline in the app: scene changes every 8 bars and the playhead moving"><source src="clips/ui-timeline.mp4" type="video/mp4"></video><figcaption><h3>Timeline</h3><p>Scene changes every 8 bars in one click. Automate any knob.</p></figcaption></figure>
     <figure class="look"><video autoplay muted loop playsinline preload="none" poster="shots/ui-media.jpg" aria-label="Media scene: a video with a logo overlay on top"><source src="clips/ui-media.mp4" type="video/mp4"></video><figcaption><h3>Your media and overlays</h3><p>Your own video or picture, with your logo on top.</p></figcaption></figure>
+  </div>
+</section>
+
+<section id="features">
+  <p class="kick">Under the hood</p>
+  <h2>More than a visualizer.</h2>
+  <p class="sub">The parts people find after their first video.</p>
+  <div class="feat">
+    <div class="f"><div class="t">Lyrics</div><h3>Lyrics that land on the word.</h3><p>Paste the lyrics and press Sync. The desktop app times every line to the vocal with a speech model that runs on your own computer. In the browser, tap the timing or load an .lrc file.</p><ul><li>16 text effects</li><li>Click to set a line</li><li>Shift all</li></ul></div>
+    <div class="f"><div class="t">Automation</div><h3>Automate any knob.</h3><p>Press Rec and play the knobs while the song runs, or draw points on the timeline. Filters, overlays, text and scenes all follow.</p><ul><li>Rec or draw</li><li>Every filter</li><li>Each overlay on its own</li></ul></div>
+    <div class="f"><div class="t">Audio analysis</div><h3>It hears the whole song before you press play.</h3><p>It finds the tempo, the downbeat, the build-ups and the drops, and picks out kick, snare, hi-hats and chords. The kick pumps, the snare snaps, the hats spark and the chords shift the colors.</p><ul><li>BPM and bars</li><li>Drops</li><li>Kick · snare · hats · chords</li></ul></div>
+    <div class="f"><div class="t">Your fonts</div><h3>Bring your own fonts.</h3><p>Add a .ttf, .otf or .woff file. It shows up in every font list in the app and is still there next time.</p><ul><li>Titles</li><li>Lyrics</li><li>Text boxes</li></ul></div>
+    <div class="f"><div class="t">Projects</div><h3>Save it. Come back to it.</h3><p>A project file keeps the song, your media and every setting. Autosave brings your work back if something closes, and Ctrl+Z undoes any step.</p><ul><li>Project files</li><li>Autosave</li><li>Undo and redo</li></ul></div>
+    <div class="f"><div class="t">Overlays</div><h3>Green screen and overlays.</h3><p>Stack your logo, pictures and videos. Remove a green or plain background in one click, pick a blend mode, and automate each layer on its own.</p><ul><li>Remove background</li><li>Blend modes</li><li>Cuts on the beat</li></ul></div>
+    <div class="f"><div class="t">New</div><h3>Scope and Clarity.</h3><p>Scope draws your song on an analog oscilloscope. Clarity snaps the picture into focus on the kick, the snare or the drop.</p><ul><li>Oscilloscope scene</li><li>Focus on the beat</li></ul></div>
+    <div class="f"><div class="t">Export</div><h3>Every format you post to.</h3><p>16:9, 9:16 and square, any part of the song, fade in and out, or no sound for Spotify Canvas. On desktop, the audio can go into the video lossless.</p><ul><li>YouTube</li><li>TikTok · Reels · Shorts</li><li>Spotify Canvas</li></ul></div>
+    <div class="f"><div class="t">Live</div><h3>Play it live.</h3><p>Let it react to the sound on your computer or a microphone, then go full screen for a party, a stream or a DJ set.</p><ul><li>System sound</li><li>Microphone</li><li>Party mode</li></ul></div>
   </div>
 </section>
 
@@ -411,8 +464,18 @@ trap type beat, trap beat, type beat 2026 …</pre><figcaption><h3>Upload text</
 </section>
 
 <section id="get">
-  <h2>Free in the browser. Full power on desktop.</h2>
-  <p class="sub">The desktop app adds 4K and removes the watermark.</p>
+  <h2>Try everything free. Export everything on desktop.</h2>
+  <p class="sub">The browser version has every scene, filter and tool to play with. The desktop app removes the limits on what you can export.</p>
+  <div class="tbl" role="table" aria-label="Web version compared with the desktop app">
+    <div class="r" role="row"><span role="columnheader">What you get</span><span role="columnheader">Web · free</span><span role="columnheader">Desktop · <span data-price>$19.99</span> once</span></div>
+    <div class="r" role="row"><span role="rowheader">Every scene, filter and effect, live</span><span role="cell">Yes</span><span role="cell">Yes</span></div>
+    <div class="r" role="row"><span role="rowheader">Beat Pack, timeline, automation, projects, your own fonts</span><span role="cell">Yes</span><span role="cell">Yes</span></div>
+    <div class="r" role="row"><span role="rowheader">Export resolution</span><span role="cell">Up to 1080p</span><span role="cell">Up to 4K (1440p and 2160p)</span></div>
+    <div class="r" role="row"><span role="rowheader">Watermark</span><span role="cell">Small watermark</span><span role="cell">None</span></div>
+    <div class="r" role="row"><span role="rowheader">Pro effects in the export: 18 filters (Xerox, Sift, Melt, Datamosh, Pixel Sort and more) and the Skull, Visionary and Disc scene looks</span><span role="cell">Try them live, export without them</span><span role="cell">Yes</span></div>
+    <div class="r" role="row"><span role="rowheader">Lyrics sync and lyrics detection (speech model on your computer)</span><span role="cell">Tap timing or .lrc file</span><span role="cell">Yes</span></div>
+    <div class="r" role="row"><span role="rowheader">Lossless audio in the video (24-bit)</span><span role="cell">No</span><span role="cell">Yes</span></div>
+  </div>
   <div class="price">
     <div><div class="amt"><span data-price>$19.99</span><small>once, no subscription</small></div>
       <ul><li>Instant download</li><li>License key by email</li><li>Use it on up to 3 PCs</li><li>Your videos are yours, commercial use included</li></ul></div>
@@ -431,6 +494,7 @@ trap type beat, trap beat, type beat 2026 …</pre><figcaption><h3>Upload text</
   <h2>Good to know.</h2>
   <div class="faq">
     <details><summary>Is it a subscription?</summary><p>No. You pay <span data-price>$19.99</span> once and the desktop app is yours to keep. The web version is free to use.</p></details>
+    <details><summary>What is different in the free web version?</summary><p>You can try everything in the browser. The export is up to 1080p with a small watermark, and Pro effects are left out of it. The Pro effects are 18 filters (Melt, Xerox, Sci-fi HUD, Comic, Trip, Kaleido Tunnel, Datamosh, Neon Edge, Infinity Echo, Pixel Sort, Sift, Fluted Glass, Rain Window, Riso, Engrave, Prism, Pop Grid and Anamorphic Flare) and the Skull, Visionary and Disc looks in Fractal, Organic and Swarm. If your look uses one, the app tells you before the export starts. Lyrics sync and lossless audio are only in the desktop app.</p></details>
     <details><summary>What happens after I buy?</summary><p>Gumroad sends you the download link and a license key right away. Install the app, paste the key, and you are ready. One key works on up to 3 computers that you use yourself.</p></details>
     <details><summary>Can I use the videos commercially?</summary><p>Yes. Videos you make with Afterhours VFX are yours: music releases, client work, ads and social media. You just need the rights to the music and media you put in.</p></details>
     <details><summary>Is my music uploaded anywhere?</summary><p>No. Everything happens on your own computer. Your songs, images and videos never leave it. The microphone is only used when you turn on Live audio.</p></details>
@@ -480,7 +544,7 @@ var BUY_PRICE='$19.99';
   if(v&&b){var set=function(){var p=v.paused;b.textContent=p?'Play':'Pause';b.setAttribute('aria-pressed',p?'true':'false')};
     b.addEventListener('click',function(){v.dataset.user=v.paused?'':'1';if(v.paused)v.play();else v.pause();setTimeout(set,50)});v.addEventListener('play',set);v.addEventListener('pause',set);set()}
   if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches){document.documentElement.classList.remove('js');return}
-  var els=[];document.querySelectorAll('section>h2,section>.sub,.reelv,.steps>*,.packg>*,.looks>*,.fgrid>*,.ctl>*,.feat>*,.price,.faq,.final').forEach(function(e){e.classList.add('rv');els.push(e)});
+  var els=[];document.querySelectorAll('section>h2,section>.sub,.reelv,.steps>*,.packg>*,.looks>*,.fgrid>*,.ctl>*,.feat>*,.price,.faq,.final,.unitimg,.tbl').forEach(function(e){e.classList.add('rv');els.push(e)});
   var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var el=e.target,p=el.parentElement,i=p?Array.prototype.indexOf.call(p.children,el):0;el.style.transitionDelay=Math.min(i,5)*60+'ms';el.classList.add('in');io.unobserve(el)}})},{rootMargin:'0px 0px -8% 0px'});
   els.forEach(function(e){io.observe(e)})})();
 </script>
